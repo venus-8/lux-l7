@@ -70,4 +70,4 @@ Fail-fast: an invalid value exits at startup naming the variable. No hot reload 
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MITNC-1.0 — see [`LICENSE`](LICENSE).
